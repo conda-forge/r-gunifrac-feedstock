@@ -3,7 +3,7 @@
 
 package:
   name: r-gunifrac
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 357e4456fddf7ca831c03e556a61d1715672bbc61dc9d78021510d8e8c9b5071
 
 build:
-  number: 1
+  number: 2
   rpaths:
     - lib/R/lib/
     - lib/
